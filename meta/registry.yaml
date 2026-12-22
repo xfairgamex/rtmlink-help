@@ -747,7 +747,7 @@ articles:
       - CLAUDE.MD
     screenshots:
       - billing-claims-list
-    last_reviewed_commit: 6bf63d11a80d6028aab804a705ba9cd286b12a6c
+    last_reviewed_commit: d1088f562a4db7ece8b0bbb1ca49d2666716569d
 
   - path: billing/billing-suggestions.md
     section: billing
